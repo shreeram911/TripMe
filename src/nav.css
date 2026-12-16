@@ -1,0 +1,235 @@
+.atlas .maplibregl-ctrl-attrib {
+  font: 10px/14px system-ui;
+  max-width: calc(100% - 10px);
+}
+.atlas .maplibregl-ctrl-attrib a {
+  display: inline;
+  padding: 0;
+  font-size: inherit;
+  line-height: inherit;
+}
+.atlas {
+  position: relative;
+  height: 100%;
+  width: 100%;
+}
+.atlasTools,
+.retryVector {
+  position: absolute;
+  z-index: 8;
+  top: 10px;
+  right: 10px;
+  display: grid;
+  gap: 4px;
+}
+.atlasTools button,
+.retryVector,
+.tripPin,
+.vehiclePin {
+  background: white;
+  color: #06483d;
+  border: 0;
+  border-radius: 12px;
+  box-shadow: 0 2px 9px #16383433;
+  padding: 6px;
+  font: 700 17px system-ui;
+}
+.atlasTools button {
+  width: 36px;
+  height: 36px;
+}
+.retryVector {
+  left: 12px;
+  right: auto;
+  font-size: 12px;
+}
+.tripPin,
+.vehiclePin {
+  border-radius: 50%;
+  min-width: 28px;
+  height: 28px;
+  padding: 2px;
+  font-size: 12px;
+  border: 2px solid white;
+}
+.tripPin.main {
+  z-index: 2;
+  background: #067861;
+  color: white;
+}
+.tripPin.now {
+  background: #bd510c;
+  color: white;
+  z-index: 4;
+}
+.tripPin.past {
+  background: #596d6b;
+  color: white;
+}
+.vehiclePin {
+  color: white;
+  background: #195ae2;
+  font-size: 21px;
+  line-height: 26px;
+  text-align: center;
+  z-index: 5;
+  width: 36px;
+  height: 36px;
+  transition: transform 0.55s linear;
+}
+.atlas .maplibregl-canvas {
+  max-width: none;
+}
+.atlas .maplibregl-ctrl-attrib a {
+  color: #223;
+}
+.atlas .maplibregl-ctrl button {
+  min-height: 0;
+}
+.focusMap [hidden] {
+  display: none !important;
+}
+.pilot {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  isolation: isolate;
+  background: #073e38;
+  color: #fff;
+  font:
+    600 14px "Manrope Variable",
+    sans-serif;
+}
+.pilot.immersive {
+  position: fixed;
+  z-index: 99999;
+  padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+}
+.pilotMap {
+  position: relative;
+  flex: 1;
+  min-height: 0;
+}
+.pilotTop,
+.pilotBar {
+  padding: 12px 16px;
+  display: flex;
+  gap: 8px;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.pilotTop strong {
+  font-size: clamp(16px, 2vw, 25px);
+}
+.pilot small {
+  color: #bef0dd;
+  display: block;
+}
+.pilotBtns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+.pilotBtns button,
+.pilotBtns a,
+.pit button,
+.pit a {
+  background: #e4fff0;
+  color: #064637;
+  border: 0;
+  border-radius: 11px;
+  font-size: 13px;
+  padding: 10px;
+  min-height: 40px;
+}
+.pit {
+  display: block;
+  font-weight: 500;
+  line-height: 1.45;
+  position: absolute;
+  z-index: 15;
+  right: 0;
+  bottom: 0;
+  max-height: 78%;
+  width: min(460px, 100%);
+  overflow: auto;
+  background: #fff;
+  color: #103b36;
+  border-radius: 20px 20px 0 0;
+  padding: 18px;
+  box-shadow: 0 0 30px #0003;
+}
+.pit p,
+.pit small,
+.pit b,
+.pit h3 {
+  color: #103b36;
+}
+.pit label {
+  display: inline-grid;
+  gap: 5px;
+  width: 48%;
+  margin: 10px 1%;
+}
+.pit input {
+  width: 100%;
+  min-width: 0;
+}
+.pit [role="status"] {
+  background: #edf5ef;
+  padding: 12px;
+  border-radius: 14px;
+}
+.pit article {
+  border-top: 1px solid #ddd;
+  padding: 12px 0;
+}
+.pit button {
+  margin: 4px;
+}
+.pit button:disabled {
+  opacity: 0.55;
+}
+.pit img {
+  width: 100%;
+  max-height: 160px;
+  object-fit: cover;
+}
+@media (max-width: 800px) {
+  .pilot:not(.immersive) .pilotTop,
+  .pilot:not(.immersive) .pilotBar {
+    padding: 5px 9px;
+    font-size: 11px;
+  }
+  .pilot:not(.immersive) .pilotBtns button {
+    min-height: 30px;
+    padding: 5px;
+  }
+  .pilot:not(.immersive) .pilotTop strong {
+    font-size: 13px;
+  }
+  .immersive .pilotBar {
+    padding: 8px;
+  }
+  .pilot .atlasTools {
+    display: flex;
+    flex-direction: column;
+  }
+  .pilot:not(.immersive) .atlasTools {
+    display: none;
+  }
+  .immersive .pilotBtns button,
+  .immersive .pilotBtns a {
+    padding: 8px;
+    font-size: 12px;
+  }
+}
+
+.pilotTop .gpsHint {
+  flex-basis: 100%;
+  font-size: 13px;
+  line-height: 1.45;
+  color: #e1f8ef;
+}

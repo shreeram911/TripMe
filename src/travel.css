@@ -1,0 +1,249 @@
+.tripExplore,
+.askBox,
+.atlasGrid,
+.regionForm,
+.circuit,
+.navLinks {
+  display: flex;
+  gap: 12px;
+}
+.tripExplore {
+  justify-content: center;
+  margin: 20px auto 32px;
+  color: var(--green);
+}
+.atlas {
+  padding: 32px 0 90px;
+}
+.atlas > h2 {
+  font-size: clamp(29px, 4vw, 54px);
+  margin: 8px 0 20px;
+}
+.askBox {
+  margin: 15px 0;
+  align-items: center;
+}
+.askBox input {
+  flex: 1;
+  min-width: 0;
+}
+.atlasGrid {
+  display: grid;
+  grid-template-columns: minmax(290px, 0.8fr) minmax(0, 1.3fr);
+  gap: 30px;
+  margin-top: 24px;
+}
+.atlas .circuit {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  position: sticky;
+  top: 12px;
+  align-self: start;
+  background: var(--paper);
+  padding: 16px;
+  border-radius: 22px;
+  max-height: 94dvh;
+  overflow: auto;
+  border: 1px solid var(--line);
+}
+.regionMap {
+  position: relative;
+  height: 36dvh;
+  min-height: 230px;
+  overflow: hidden;
+  border-radius: 16px;
+}
+.regionForm {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.regionForm input,
+.regionForm select,
+.city select,
+.atlas select {
+  font: inherit;
+  width: 100%;
+  min-width: 0;
+  min-height: 42px;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 8px;
+}
+.cityCard {
+  padding: 16px 0;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+.cityCard h3,
+.city h3,
+.navigator h2 {
+  margin: 6px 0 10px;
+  line-height: 1.2;
+}
+.cityPhoto {
+  width: 100%;
+  height: clamp(145px, 20vh, 245px);
+  border-radius: 16px;
+  object-fit: cover;
+}
+.cityCard details {
+  margin: 9px 0;
+}
+.cityCard summary {
+  cursor: pointer;
+  color: var(--green);
+}
+.atlas .chips,
+.city .chips,
+.navigator .chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin: 9px 0;
+}
+.atlas button[aria-pressed="true"],
+.city button[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+.navLinks {
+  flex-wrap: wrap;
+  gap: 5px 15px;
+  margin: 10px 0;
+}
+.navLinks a {
+  font-size: 13px;
+  color: var(--green);
+  min-height: 35px;
+  display: inline-flex;
+}
+.navigator > .navLinks > a:first-child {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 14px;
+  background: #006950;
+  color: white;
+  padding: 13px;
+}
+.navigator .chips button {
+  min-height: 44px;
+}
+.atlasPin {
+  display: grid;
+  place-items: center;
+  min-width: 20px;
+  width: max-content;
+  padding: 0 4px;
+  height: 20px;
+  border-radius: 18px;
+  background: #fff;
+  color: #155043;
+  font: bold 12px sans-serif;
+  box-shadow: 0 2px 8px #12292744;
+  border: 1px solid #86a098;
+}
+.atlasPin.main,
+.atlasPin.now,
+.atlasPin.past {
+  min-width: 29px;
+  height: 29px;
+  background: #006950;
+  color: white;
+  border: 2px solid white;
+}
+.atlasPin.now {
+  background: #be510b;
+}
+.atlasPin.past {
+  background: #526966;
+}
+.atlas .geo,
+.atlas .mapView {
+  position: absolute;
+  inset: 0;
+}
+.atlas .grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 9px;
+}
+.atlas label,
+.city label {
+  min-width: 0;
+}
+@media (max-width: 800px) {
+  .atlasGrid {
+    display: flex;
+    flex-direction: column-reverse;
+    gap: 16px;
+  }
+  .atlas .circuit {
+    position: relative;
+    top: 0;
+    max-height: none;
+    width: 100%;
+  }
+  .regionForm {
+    grid-template-columns: 1fr 1fr;
+  }
+  .askBox {
+    flex-wrap: wrap;
+  }
+  .regionMap {
+    height: 260px;
+  }
+  .atlas {
+    padding-top: 12px;
+  }
+  .atlas .chips button {
+    padding: 9px;
+    font-size: 12px;
+  }
+  .askBox input {
+    flex-basis: 65%;
+  }
+}
+.dayPeek {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  margin: 12px 0;
+}
+.workspace .dayPeek button {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  align-items: center;
+  text-align: left;
+  padding: 5px 8px;
+  min-height: 33px;
+  white-space: normal;
+  border: none;
+  border-radius: 8px;
+  background: var(--bg);
+  font-size: 13px;
+}
+.dayPeek button small {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+.atlasPin.past,
+.pin.visited {
+  background: #627170;
+  color: white;
+}
+.pin.inProgress {
+  outline: 3px solid #ffaf34;
+}
+.city .impact button {
+  margin-top: 8px;
+}
+.city .chips {
+  align-items: center;
+}
