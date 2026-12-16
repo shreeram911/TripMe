@@ -1,0 +1,13 @@
+# TripMe 2.0 verification
+Use npm ci, npm run lint, npm test, npm run build and npm run e2e. The browser script starts a Vite preview on 4191 and uses Chrome locally or Playwright Chromium in CI. It uses an isolated profile, never the owner's browser storage. The audited case uses the stored OSRM geometry. Test endpoints and service availability can vary. The live provider smoke test is separate.
+
+## Results on 15 December 2026
+All 18 Node tests passed. The build and browser workflow passed. Desktop and mobile screenshot output is in screens. The main flow starts in a 1440 px viewport, goes to 390 px for creation, returns to desktop, then checks 1024, 768, 430 and 360 px. The final run exercised four travellers, a ₹70,000 ceiling, History, 16–31 December, car, Belgaum Fort, Jamboti and a direct return. See ROUTE_ENGINE.md for precise figures. It tested adding a return visit then removing it before verifying the audit total.
+
+The flow also checks fullscreen, map-to-detail navigation, date and time controls, a savings preview, a local assistant budget edit, offline packing and expense persistence, four-person settlement, IndexedDB photo reload and deletion and calendar download. The regression cases cover erroneous hotel charging across midnight, return geometry, 16 date groups, exact budget reconciliation, stop edits, custom splits, duplicate strategy collapse, EV reserves, inadequate budgets, malformed inputs and schedule conflicts.
+
+The API test simulates network failures and hosted JSON results without spending account credit. The PostgreSQL test runs the migration in PGlite with simulated auth functions. It checks anonymous, unrelated, owner, viewer, editor and feedback administrator access. These cannot replace hosted auth and provider verification.
+
+With the local server on 4173, run node tests/performance.mjs for route navigation, viewport overflow and paint timings. Run node tests/live.mjs only with authorised endpoints. It starts preview on 4198, uses fixed example queries and reports individual HTTP responses. Set TRIPME_LOCAL_DEMO=1 for light non-commercial evaluation only. tests/enrich.mjs and tests/photos.mjs are separate data acquisition scripts. Do not run them as regression tests or refresh production assets without verifying rights and metadata. The former tests/snapshot.ts writes the original base dataset and should not be used on the upgraded dataset without a backup.
+
+Pending verification includes physical PWA installation and updates across multiple devices, hosted login and recovery, real group sessions and concurrent cloud transfers, paid providers, accessibility audit, background execution limits, field testing and release load testing.

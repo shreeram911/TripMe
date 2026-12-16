@@ -1,0 +1,59 @@
+canvas 1
+stats [
+  {
+    from: 'Bagalkot',
+    to: 'Goa',
+    date: '2026-12-16',
+    time: '07:00',
+    back: '2026-12-31',
+    people: 4,
+    children: 0,
+    budget: 70000,
+    mode: 'Car',
+    model: '',
+    mileage: 15,
+    rate: 100,
+    tank: 40,
+    range: 300,
+    charge: 90,
+    capacity: 45,
+    speed: 60,
+    rest: 120,
+    maxDrive: 9,
+    night: true,
+    corridor: 20,
+    detour: 50,
+    extra: 150,
+    food: 400,
+    room: 1800,
+    tolls: 0,
+    fees: 0,
+    other: 0,
+    buffer: 10,
+    interest: 'Heritage',
+    exclude: '',
+    must: '',
+    notes: '',
+    estimatedRoad: false,
+    interests: [ 'Heritage' ]
+  },
+  [ 'Belgaum Fort' ],
+  [ 'Belgaum Fort', 'Jamboti', 'Kamal Basadi' ],
+  'Forecast unavailable'
+]
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('.placeButton').filter({ hasText: 'Jamboti' })
+
+    at C:\Users\Hp\OneDrive\Documents\Desktop\Project\TripMe\tests\browser.mjs:120:69 {
+  log: [
+    "  - waiting for locator('.placeButton').filter({ hasText: 'Jamboti' })"
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v26.14.0

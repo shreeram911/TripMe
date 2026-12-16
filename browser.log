@@ -1,0 +1,61 @@
+canvas 1
+stats [
+  {
+    from: 'Bagalkot',
+    to: 'Goa',
+    date: '2026-12-16',
+    time: '07:00',
+    back: '2026-12-31',
+    people: 4,
+    children: 0,
+    budget: 70000,
+    mode: 'Car',
+    model: '',
+    mileage: 15,
+    rate: 100,
+    tank: 40,
+    range: 300,
+    charge: 90,
+    capacity: 45,
+    speed: 60,
+    rest: 120,
+    maxDrive: 9,
+    night: true,
+    corridor: 20,
+    detour: 50,
+    extra: 150,
+    food: 400,
+    room: 1800,
+    tolls: 0,
+    fees: 0,
+    other: 0,
+    buffer: 10,
+    interest: 'Heritage',
+    exclude: '',
+    must: '',
+    notes: '',
+    estimatedRoad: false,
+    interests: [ 'Heritage' ]
+  },
+  [ 'Belgaum Fort' ],
+  [ 'Belgaum Fort', 'Jamboti', 'Kamal Basadi' ],
+  'Forecast unavailable'
+]
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+
+  assert(await pane.evaluate((el) => el.isConnected))
+
+    at file:///C:/Users/Hp/OneDrive/Documents/Desktop/Project/TripMe/tests/browser.mjs:112:3 {
+  generatedMessage: true,
+  code: 'ERR_ASSERTION',
+  actual: false,
+  expected: true,
+  operator: '==',
+  diff: 'simple'
+}
+
+Node.js v26.14.0

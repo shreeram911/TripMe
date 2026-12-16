@@ -1,0 +1,105 @@
+canvas 1
+stats [
+  {
+    from: 'Bagalkot',
+    to: 'Goa',
+    date: '2026-12-16',
+    time: '07:00',
+    back: '2026-12-31',
+    people: 4,
+    children: 0,
+    budget: 70000,
+    mode: 'Car',
+    model: '',
+    mileage: 15,
+    rate: 100,
+    tank: 40,
+    range: 300,
+    charge: 90,
+    capacity: 45,
+    speed: 60,
+    rest: 120,
+    maxDrive: 9,
+    night: true,
+    corridor: 20,
+    detour: 50,
+    extra: 150,
+    food: 400,
+    room: 1800,
+    tolls: 0,
+    fees: 0,
+    other: 0,
+    buffer: 10,
+    interest: 'Heritage',
+    exclude: '',
+    must: '',
+    notes: '',
+    estimatedRoad: false,
+    interests: [ 'Heritage' ]
+  },
+  [ 'Belgaum Fort' ],
+  [ 'Belgaum Fort', 'Jamboti', 'Kamal Basadi' ],
+  'Forecast unavailable'
+]
+node:internal/modules/run_main:111
+    triggerUncaughtException(
+    ^
+
+locator.click: Timeout 30000ms exceeded.
+Call log:
+  - waiting for locator('[title="Belgaum Fort"]')
+    - locator resolved to <button type="button" title="Belgaum Fort" aria-label="Belgaum Fort" class="tripPin main maplibregl-marker maplibregl-marker-anchor-center">1</button>
+  - attempting click action
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <button type="button" title="Kamal Basadi" aria-label="Kamal Basadi" class="tripPin maplibregl-marker maplibregl-marker-anchor-center">+</button> intercepts pointer events
+    - retrying click action
+    - waiting 20ms
+    2 × waiting for element to be visible, enabled and stable
+      - element is visible, enabled and stable
+      - scrolling into view if needed
+      - done scrolling
+      - <button type="button" title="Kamal Basadi" aria-label="Kamal Basadi" class="tripPin maplibregl-marker maplibregl-marker-anchor-center">+</button> intercepts pointer events
+    - retrying click action
+      - waiting 100ms
+    57 × waiting for element to be visible, enabled and stable
+       - element is visible, enabled and stable
+       - scrolling into view if needed
+       - done scrolling
+       - <button type="button" title="Kamal Basadi" aria-label="Kamal Basadi" class="tripPin maplibregl-marker maplibregl-marker-anchor-center">+</button> intercepts pointer events
+     - retrying click action
+       - waiting 500ms
+
+    at C:\Users\Hp\OneDrive\Documents\Desktop\Project\TripMe\tests\browser.mjs:109:48 {
+  log: [
+    `  - waiting for locator('[title="Belgaum Fort"]')`,
+    '    - locator resolved to <button type="button" title="Belgaum Fort" aria-label="Belgaum Fort" class="tripPin main maplibregl-marker maplibregl-marker-anchor-center">1</button>',
+    '  - attempting click action',
+    '    2 × waiting for element to be visible, enabled and stable',
+    '      - element is visible, enabled and stable',
+    '      - scrolling into view if needed',
+    '      - done scrolling',
+    '      - <button type="button" title="Kamal Basadi" aria-label="Kamal Basadi" class="tripPin maplibregl-marker maplibregl-marker-anchor-center">+</button> intercepts pointer events',
+    '    - retrying click action',
+    '    - waiting 20ms',
+    '    2 × waiting for element to be visible, enabled and stable',
+    '      - element is visible, enabled and stable',
+    '      - scrolling into view if needed',
+    '      - done scrolling',
+    '      - <button type="button" title="Kamal Basadi" aria-label="Kamal Basadi" class="tripPin maplibregl-marker maplibregl-marker-anchor-center">+</button> intercepts pointer events',
+    '    - retrying click action',
+    '      - waiting 100ms',
+    '    57 × waiting for element to be visible, enabled and stable',
+    '       - element is visible, enabled and stable',
+    '       - scrolling into view if needed',
+    '       - done scrolling',
+    '       - <button type="button" title="Kamal Basadi" aria-label="Kamal Basadi" class="tripPin maplibregl-marker maplibregl-marker-anchor-center">+</button> intercepts pointer events',
+    '     - retrying click action',
+    '       - waiting 500ms'
+  ],
+  name: 'TimeoutError'
+}
+
+Node.js v26.14.0

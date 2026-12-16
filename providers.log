@@ -1,0 +1,18 @@
+{"name":"Bagalkot to Bengaluru","source":"Valhalla · auto","points":4977,"turns":25,"legs":[{"km":541.849,"min":752.4328666666667}],"at":"2026-12-16T02:43:56.709Z"}
+{"name":"Bagalkot to Pune","source":"Valhalla · motorcycle","points":4711,"turns":30,"legs":[{"km":428.031,"min":712.9875499999999}],"at":"2026-12-16T02:43:57.157Z"}
+{"name":"Chennai to Mangaluru","source":"Valhalla · auto","points":9247,"turns":54,"legs":[{"km":724.606,"min":1012.3971333333334}],"at":"2026-12-16T02:43:59.545Z"}
+{"name":"Two intermediate stops","source":"Valhalla · auto","points":5471,"turns":38,"legs":[{"km":46.182,"min":62.916266666666665},{"km":20.502,"min":40.471983333333334},{"km":537.769,"min":778.8555833333334}],"at":"2026-12-16T02:44:00.035Z"}
+{"name":"Central Pune","source":"Valhalla · motor_scooter","points":56,"turns":7,"legs":[{"km":1.327,"min":5.579466666666666}],"at":"2026-12-16T02:44:01.083Z"}
+{"name":"Central Pune","source":"Valhalla · pedestrian","points":71,"turns":15,"legs":[{"km":1.258,"min":15.272400000000001}],"at":"2026-12-16T02:44:02.428Z"}
+{"name":"Central Pune","source":"Valhalla · bicycle","points":58,"turns":7,"legs":[{"km":1.369,"min":4.599483333333334}],"at":"2026-12-16T02:44:03.684Z"}
+photon 8 {
+  name: 'Bagalkot, Station Road, Bagalkote, Bagalakote taluk, Karnataka, India',
+  xy: [ 75.6999315, 16.1793224 ],
+  india: true
+}
+reverse 1 {
+  name: 'Banyan, Shivaji Road, Pune, Pune City Subdistrict, Maharashtra, India',
+  xy: [ 73.8560878, 18.5199741 ],
+  india: true
+}
+services HTTP 503

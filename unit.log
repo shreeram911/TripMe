@@ -1,0 +1,50 @@
+npm notice run tripme@2.0.0 test
+npm notice run tsx --test tests/*.test.ts
+✔ API method, origin, schemas, unavailable providers, fallback, quota (231.9542ms)
+✔ Postgres grants, isolation, versions and membership (3469.5909ms)
+✔ independent return legs, allowance and reserve (7.1078ms)
+✔ road detour differs from corridor distance (2.1822ms)
+✔ invalid inputs (2.4107ms)
+✔ EV charging, insufficient budget, impossible return (164.769ms)
+✔ custom settlement conserves money (2.2843ms)
+✔ paise conservation (0.3507ms)
+✔ IST opening window includes full visit (0.2744ms)
+✔ schema rejects corrupt road (0.8438ms)
+✔ A. Passenger fares and three local days remain independent of road geometry (16.8747ms)
+✔ B. Only selected road stops get Google Maps legs (12.6795ms)
+✔ C/D. District coverage, circuit order and local facts (3.9197ms)
+✔ E. Round-trip window includes the return, visit and actual budget (120.8131ms)
+✔ G. Progress restores after serialisation and never advances on arrival alone (10.6156ms)
+✔ One-way stays start on arrival day and include all room nights (19.4596ms)
+✔ Room capacity and separate airport transfer affect the holiday (7.3186ms)
+✔ Manual road allowance is charged once, independent of driver costs (4.1815ms)
+✔ Polyline6 order, truncation, profiles and unsupported transit (2.7524ms)
+✔ GPS accuracy, stale fixes, bearing, projection and cooldown (0.9207ms)
+✔ Overpass facility types remain separate from attractions (0.6886ms)
+✔ Trip AI requires a cited Responses result and web search (29.4068ms)
+✔ Bagalkot travel includes detour once and reserve once (17.586ms)
+✔ Organic Maps orders parameters, flips longitude and encodes names (0.5752ms)
+✔ December audit exactly reconciles dates, kilometres, costs and travel time (8.0682ms)
+✔ direct and alternatives avoid duplicate labels and use same totals (21.7494ms)
+✔ visit edits shift outbound arrival independently of fixed return (0.6866ms)
+✔ return sightseeing uses return geometry without changing outbound (6.0454ms)
+✔ savings proposal leaves original assumptions alone (1.1649ms)
+✔ overnight highway journey without stay never charges a hotel (0.4002ms)
+✔ user train fare applies once per person per direction, no fuel (0.8362ms)
+✔ reject malformed dates and inconsistent return legs (1.9321ms)
+✔ reduce preserves group cap and offers longest affordable stay (55.1064ms)
+✔ detour limit uses the same rounded leg times as itinerary (1.0461ms)
+✔ Road legs A to B to E to Z exclude unselected options and recalculate on removal (3.5343ms)
+ℹ tests 35
+ℹ suites 0
+ℹ pass 35
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 4640.1717
+npm notice
+npm notice New minor version of npm available! 12.0.2 -> 12.2.3
+npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+npm notice To update run: npm install -g npm@12.2.3
+npm notice

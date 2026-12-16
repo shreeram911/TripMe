@@ -1,0 +1,7 @@
+preview light 6.02
+preview dark 6.02
+C [ [ 'FixtureB', 'FixtureD' ], 45, 60, 1210 ] [ [ 'FixtureB', 'FixtureC', 'FixtureD' ], 60, 80, 1320 ] [ [ 'FixtureB', 'FixtureC' ], 45, 60, 1210 ]
+details light 6.02
+details dark 6.02
+G offline prepared leg restored
+I failures handled

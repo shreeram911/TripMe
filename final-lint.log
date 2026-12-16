@@ -1,0 +1,4 @@
+npm notice run tripme@2.0.0 lint
+npm notice run prettier --check src api server tests
+Checking formatting...
+All matched files use Prettier code style!

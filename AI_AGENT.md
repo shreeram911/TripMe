@@ -1,0 +1,9 @@
+# TripMe research and assistant
+
+The browser orchestrates a bounded, cancellable foreground workflow. The server implements allowlisted POST tools. The location step tries the city index, coordinates, configured ORS or Wikipedia coordinates. Saved road geometry takes precedence for known endpoints. Other paths call OSRM then ORS when configured. Endpoint and corridor samples query Wikipedia geosearch. Overpass can also supply named attractions, opening information and destination services. The engine merges the results with the local index and checks each candidate against an actual road route. A missing response never becomes a synthetic distance.
+
+Up to four unsaved outward and two unsaved return detour requests are attempted during initial generation. Up to nine candidates per direction can be shown including cached results. The UI reports the active stage, not a fabricated percentage. Information shown in the data panel reflects completed requests. Place articles are retrieved on demand. The details panel compares the actual edited trip with the current trip before applying changes.
+
+Local assistant commands invoke the budgeting, plan editing, discovery, comparison and search tools. For example, Reduce trip by ₹2,000 targets lower estimated spending. Reduce budget by 2000 lowers the available budget. Suggested savings are spending limits. Hotel links do not supply inventory. Asking about return stops opens measured candidates for the return route. Keyword parsing has limited coverage. An optional hosted model maps other edit requests into a strict schema. It can name a known stop, time, budget and night preference. It cannot submit bookings or supply route measurements.
+
+Public reads have timeouts and failure states. There is no durable queue, unattended agent, open-ended browsing, live traffic feed or background GPS. AI credentials, third-party service access and production controls are separate requirements.

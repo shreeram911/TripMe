@@ -1,0 +1,16 @@
+services:
+  routing:
+    image: ghcr.io/valhalla/valhalla-scripted:3.9.3@sha256:d438516425e785442562852d2f38d048478b6895bb15850491b81332f85bc4be
+    ports:
+      - "127.0.0.1:8002:8002"
+    volumes:
+      - routing-data:/custom_files
+    environment:
+      tile_urls: ${TRIPME_EXTRACT_URL:-https://download.geofabrik.de/asia/india-latest.osm.pbf}
+      build_elevation: "False"
+      build_admins: "True"
+      build_time_zones: "True"
+      server_threads: "2"
+    restart: unless-stopped
+volumes:
+  routing-data:

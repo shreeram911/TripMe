@@ -1,0 +1,14 @@
+Error: Worker failed to load. Check that the worker URL is correct.
+    at Worker.<anonymous> (http://127.0.0.1:4173/assets/Atlas-CK6ELao7.js:1:192945
+200 https://tiles.openfreemap.org/styles/liberty
+200 https://tiles.openfreemap.org/planet
+200 https://tiles.openfreemap.org/sprites/ofm_f384/ofm.json
+200 https://tiles.openfreemap.org/sprites/ofm_f384/ofm.png
+200 https://tiles.openfreemap.org/natural_earth/ne2sr/5/22/14.png
+200 https://tiles.openfreemap.org/natural_earth/ne2sr/5/22/15.png
+200 https://tiles.openfreemap.org/natural_earth/ne2sr/5/23/14.png
+200 https://tiles.openfreemap.org/natural_earth/ne2sr/5/21/14.png
+200 https://tiles.openfreemap.org/natural_earth/ne2sr/5/21/15.png
+200 https://tiles.openfreemap.org/natural_earth/ne2sr/5/24/14.png
+200 https://tiles.openfreemap.org/natural_earth/ne2sr/5/23/15.png
+200 https://tiles.openfreemap.org/natural_earth/ne2sr/5/24/15.png

@@ -1,0 +1,1 @@
+src/Directions.tsx(68,101): error TS2339: Property 'area' does not exist on type '{ name: string; xy: number[]; kind: string; minutes: number; hours: string; d: number; index: number; }'.

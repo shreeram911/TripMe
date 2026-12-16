@@ -1,0 +1,91 @@
+canvas 1
+stats [
+  {
+    from: 'Bagalkot',
+    to: 'Goa',
+    date: '2026-12-16',
+    time: '07:00',
+    back: '2026-12-31',
+    people: 4,
+    children: 0,
+    budget: 70000,
+    mode: 'Car',
+    model: '',
+    mileage: 15,
+    rate: 100,
+    tank: 40,
+    range: 300,
+    charge: 90,
+    capacity: 45,
+    speed: 60,
+    rest: 120,
+    maxDrive: 9,
+    night: true,
+    corridor: 20,
+    detour: 50,
+    extra: 150,
+    food: 400,
+    room: 1800,
+    tolls: 0,
+    fees: 0,
+    other: 0,
+    buffer: 10,
+    interest: 'Heritage',
+    exclude: '',
+    must: '',
+    notes: '',
+    estimatedRoad: false,
+    interests: [ 'Heritage' ]
+  },
+  [ 'Belgaum Fort' ],
+  [ 'Belgaum Fort', 'Jamboti', 'Kamal Basadi' ],
+  'Forecast unavailable'
+]
+computed TRIP ESTIMATE
+₹61,606
+
+₹15,401.5 / person
+
+₹8,394 remaining
+View breakdown
+TIME & DISTANCE
+Driving time
+8h 34m
+Visits
+1h 30m
+Breaks
+1h 0m
+Extra time on road
+2m
+Overall elapsed
+15d 4h 56m
+Extra distance
+0.3 km
+Fuel
+34.0 L
+Goa arrival
+16 Dec, 1:08 pm
+Back in Bagalkot
+31 Dec, 11:56 am
+Ask about this route
+mobile width 360
+Savings TARGET · ₹19,991
+Keep dates
+₹48,585
+Return earlier
+₹19,477
+Save ₹46,990
+Estimate
+₹66,467 → ₹19,477
+Return
+2026-12-31 → 2026-12-18
+Nights
+16 → 3
+
+Home by 18 Dec, 3:59 pm. Check bookings before changing dates.
+
+₹514 left in budget. Room and meal amounts are spending targets.
+
+Apply changes
+Cancel
+PASS
